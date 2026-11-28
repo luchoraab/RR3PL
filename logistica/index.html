@@ -302,47 +302,49 @@
       </div>
     </section>
 
-    <section class="section work-section" id="trabaja">
-      <div class="container quote-grid">
-        <div class="quote-copy">
-          <p class="kicker">Trabajá con nosotros</p>
-          <h2>Sumate al equipo de cadetería</h2>
-          <p>Contanos con qué vehículo te movés, en qué zonas de Córdoba podés trabajar y qué horarios tenés disponibles.</p>
-
-          <div class="requirements">
-            <span>Responsabilidad y puntualidad</span>
-            <span>Buena presentación personal</span>
-            <span>Disponibilidad operativa</span>
-            <span>Documentación al día</span>
+    <section class="section work-section" id="trabaja" aria-labelledby="courier-title">
+      <div class="container">
+        <div class="courier-card">
+          <div>
+            <p class="kicker">Trabajá con nosotros</p>
+            <h2 id="courier-title">Sumate al equipo de cadetería</h2>
+            <p>Hacemos retiros y entregas para empresas y comercios en Córdoba. Contanos en qué zonas y horarios podés trabajar.</p>
+          </div>
+          <div class="courier-application">
+            <h3>Para postularte</h3>
+            <ul>
+              <li>Indicá cómo te movés, tu zona y tu disponibilidad.</li>
+              <li>Contanos si tenés experiencia en repartos.</li>
+              <li>Revisá tu postulación y enviala por WhatsApp.</li>
+            </ul>
+            <a class="consultation-fallback consultation-open" href="https://wa.me/5493517059319?text=Hola%2C%20quiero%20postularme%20como%20cadete.">Postularme como cadete por WhatsApp</a>
+            <form class="form-card" id="workForm" data-dialog-title="Postularme como cadete" hidden method="post">
+              <label>Nombre y apellido
+                <input name="nombre" autocomplete="name" maxlength="100" required>
+              </label>
+              <label>¿Con qué vehículo te movés?
+                <select name="vehiculo" required>
+                  <option value="">Elegí una opción</option>
+                  <option>Moto</option>
+                  <option>Auto</option>
+                  <option>Bicicleta</option>
+                  <option>No tengo vehículo</option>
+                </select>
+              </label>
+              <label>Zona donde podés trabajar
+                <input name="zona" placeholder="Ej. Centro y Nueva Córdoba" maxlength="120" required>
+              </label>
+              <label>Días y horarios disponibles
+                <input name="disponibilidad" placeholder="Ej. Lunes a viernes por la tarde" maxlength="140" required>
+              </label>
+              <label class="full">Experiencia en repartos (opcional)
+                <textarea name="experiencia" rows="2" maxlength="350" placeholder="Si ya hiciste repartos, contanos brevemente."></textarea>
+              </label>
+              <p class="full">Se abrirá WhatsApp con tu postulación lista para revisar y enviar.</p>
+              <button class="button button-dark full" type="submit">Continuar en WhatsApp</button>
+            </form>
           </div>
         </div>
-
-        <a class="consultation-fallback consultation-open" href="https://wa.me/5493517059319?text=Hola%2C%20quiero%20postularme%20como%20cadete.">Postularme como cadete por WhatsApp</a>
-        <form class="form-card" id="workForm" data-dialog-title="Postularme como cadete" hidden method="post">
-          <label>Nombre y apellido
-            <input name="nombre" autocomplete="name" maxlength="100" required>
-          </label>
-          <label>¿Con qué vehículo te movés?
-            <select name="vehiculo" required>
-              <option value="">Elegí una opción</option>
-              <option>Moto</option>
-              <option>Auto</option>
-              <option>Bicicleta</option>
-              <option>No tengo vehículo</option>
-            </select>
-          </label>
-          <label>Zona donde podés trabajar
-            <input name="zona" placeholder="Ej. Centro y Nueva Córdoba" maxlength="120" required>
-          </label>
-          <label>Días y horarios disponibles
-            <input name="disponibilidad" placeholder="Ej. Lunes a viernes por la tarde" maxlength="140" required>
-          </label>
-          <label class="full">Experiencia en repartos (opcional)
-            <textarea name="experiencia" rows="2" maxlength="350" placeholder="Si ya hiciste repartos, contanos brevemente."></textarea>
-          </label>
-          <p class="full">Se abrirá WhatsApp con tu postulación lista para revisar y enviar.</p>
-          <button class="button button-dark full" type="submit">Continuar en WhatsApp</button>
-        </form>
       </div>
     </section>
   </main>
