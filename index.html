@@ -21,6 +21,7 @@
     } catch {}
   </script>
   <link rel="stylesheet" href="portal.css">
+  <link rel="stylesheet" href="galeria.css">
   <meta property="og:type" content="website"><meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="Grupo RAAB"><meta property="og:title" content="Grupo RAAB en Córdoba | Alquiler de autos, logística y software">
   <meta property="og:description" content="RR Motors · RR Third-Party Logistics · RR Digital Solutions">
@@ -121,9 +122,47 @@
         <button type="submit" class="consultation-open">Abrir correo para adjuntar mi CV</button>
       </form>
     </section>
+<section class="portal-gallery" id="galeria" aria-labelledby="galeria-titulo">
+<h2 id="galeria-titulo">Grupo RAAB en imágenes</h2>
+<div class="gallery-filters" role="group" aria-label="Filtrar galería" hidden>
+  <button type="button" data-filter="all" aria-pressed="true">Todo</button>
+  <button type="button" data-filter="flota" aria-pressed="false">Flota</button>
+  <button type="button" data-filter="equipo" aria-pressed="false">Equipo</button>
+  <button type="button" data-filter="videos" aria-pressed="false">Videos</button>
+</div>
+<div class="gallery" id="galeria-fotos">
+  <img data-category="flota" src="luciano-raab/chevrolet-easyauto.webp" alt="Luciano Raab recibe las llaves junto a un Chevrolet plateado frente a una concesionaria" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/flota-nocturna.webp" alt="Vista panorámica de la flota de RR Motors de noche" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/fiat-cronos.webp" alt="Luciano Raab y un acompañante entre dos Fiat Cronos con las luces encendidas" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/chevrolet-blanco.webp" alt="Luciano Raab junto a un Chevrolet blanco frente a una concesionaria" loading="lazy" decoding="async">
+  <img data-category="equipo" src="luciano-raab/indumentaria-rr.webp" alt="Luciano Raab y un compañero muestran sus remeras con el logo RR" loading="lazy" decoding="async">
+  <img data-category="equipo" src="luciano-raab/encuentro-rr.webp" alt="Luciano Raab en un retrato grupal bajo techo" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/luciano-raab-flota.webp" alt="Luciano Raab junto a un vehículo con la indumentaria de Grupo RAAB" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/luciano-raab-operaciones.webp" alt="Luciano Raab trabajando sobre el parabrisas de un vehículo" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/equipo-easyauto.webp" alt="Integrantes de Grupo RAAB junto a un Fiat frente a una concesionaria" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/luciano-nissan-versa.webp" alt="Luciano Raab sentado sobre el capó de un Nissan Versa blanco" loading="lazy" decoding="async">
+  <img data-category="equipo" src="luciano-raab/galeria-705687.webp" alt="Integrante de Grupo RAAB durante una charla" loading="lazy" decoding="async">
+  <img data-category="equipo" src="luciano-raab/galeria-705656.webp" alt="Integrantes de Grupo RAAB en una presentación" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/galeria-695919.webp" alt="Equipo de RR Motors revisando el motor de un Fiat" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/galeria-690803.webp" alt="Integrante de Grupo RAAB junto a un Fiat" loading="lazy" decoding="async">
+  <img data-category="equipo" src="luciano-raab/galeria-669334.webp" alt="Encuentro del equipo de Grupo RAAB" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/galeria-595777.webp" alt="Revisión de una rueda de la flota" loading="lazy" decoding="async">
+  <img data-category="flota" src="luciano-raab/galeria-376378.webp" alt="Entrega de llaves junto a un Fiat" loading="lazy" decoding="async">
+  <video data-category="videos" poster="luciano-raab/galeria-690801-poster.webp" src="luciano-raab/galeria-690801.mp4" aria-label="Video de Grupo RAAB 1" controls playsinline preload="none"></video>
+  <video data-category="videos" poster="luciano-raab/galeria-610515-poster.webp" src="luciano-raab/galeria-610515.mp4" aria-label="Video de Grupo RAAB 2" controls playsinline preload="none"></video>
+  <video data-category="videos" poster="luciano-raab/galeria-721873-poster.webp" src="luciano-raab/galeria-721873.mp4" aria-label="Video de Grupo RAAB 3" controls playsinline preload="none"></video>
+</div>
+<div class="gallery-controls" hidden>
+  <button type="button" aria-controls="galeria-fotos" data-step="-1" aria-label="Elemento anterior">‹</button>
+  <span class="gallery-count" aria-label="Posición en la galería"></span>
+  <button type="button" aria-controls="galeria-fotos" data-step="1" aria-label="Elemento siguiente">›</button>
+  <button type="button" class="gallery-play" aria-controls="galeria-fotos">Reproducir</button>
+</div>
+</section>
     <footer class="portal-footer"><span>© 2026 Grupo RAAB · RR RAAB S.A.S. · CUIT 33-71952606-9</span><a href="mailto:contacto@rr-raab.com">contacto@rr-raab.com</a></footer>
   </main>
   <script src="portal-intro.js" defer></script>
   <script src="team.js" defer></script>
+  <script src="luciano-raab/galeria.js" defer></script>
 </body>
 </html>
