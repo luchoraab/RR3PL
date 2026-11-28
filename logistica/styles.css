@@ -1290,15 +1290,3 @@ body::after {
     -webkit-backdrop-filter: none;
   }
 }
-
-.delivery-proof h2 { margin: 12px 0; }
-.delivery-proof dl { margin: 0; }
-.delivery-proof dl div {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
-  gap: 12px;
-  padding: 14px 0;
-  border-bottom: 1px solid #ffffff26;
-}
-.delivery-proof dd { margin: 0; font-weight: 700; }
-.delivery-proof p { color: #ced4de; }
