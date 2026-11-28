@@ -1,0 +1,32 @@
+.unit-header {
+  font-family: Roboto, system-ui, sans-serif;
+}
+
+.unit-header nav a {
+  font-size: .875rem;
+}
+
+.unit-header nav :is(.nav-cta, .nav-talk) {
+  border-radius: 999px;
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+@media (min-width: 1024px) {
+  .unit-header:is(.site-header, .digital-head) {
+    width: min(1240px, calc(100% - 64px));
+    min-height: 68px;
+    top: 12px;
+    border-radius: 22px;
+  }
+
+  .unit-header .header-inner { height: 66px; }
+
+  .unit-header :is(.brand, .digital-brand) img {
+    width: 176px;
+    height: 52px;
+    object-fit: contain;
+  }
+}

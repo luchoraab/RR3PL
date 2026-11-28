@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="styles.css" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://rr-raab.com/logistica/#empresa","name":"RR 3PL · Third-Party Logistics","alternateName":"RR Third-Party Logistics","url":"https://rr-raab.com/logistica/","logo":"https://rr-raab.com/logistica/assets/rr-3pl-logo.png","image":"https://rr-raab.com/logistica/assets/grupo-raab.jpg","description":"Cadetería privada y servicios de logística tercerizada para empresas, comercios y profesionales en Córdoba, Argentina.","telephone":"+54-9-351-705-9319","email":"contacto@rr-raab.com","address":{"@type":"PostalAddress","streetAddress":"Prudencio Bustos 152","addressLocality":"Córdoba","addressRegion":"Córdoba","addressCountry":"AR"},"areaServed":{"@type":"AdministrativeArea","name":"Córdoba, Argentina"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios RR 3PL","itemListElement":[{"@type":"OfferCatalog","name":"Cadetería privada"},{"@type":"OfferCatalog","name":"Seguimiento operativo de envíos"},{"@type":"OfferCatalog","name":"Cobranzas y rendición"},{"@type":"OfferCatalog","name":"Trámites y comisionista"},{"@type":"OfferCatalog","name":"Logística inversa"},{"@type":"OfferCatalog","name":"Entregas on-demand"}]},"parentOrganization":{"@id":"https://rr-raab.com/#organizacion"}}</script>
   <link rel="stylesheet" href="../consultation-dialog.css">
+  <link rel="stylesheet" href="../unit-header.css">
   <script src="../consultation-submit.js" defer></script>
   <script src="../consultation-dialog.js" defer></script>
   <script src="../floating-menu.js" defer></script>
@@ -37,7 +38,7 @@
 <body>
   <div class="top-line" id="topLine"></div>
 
-  <header class="site-header" id="siteHeader">
+  <header class="site-header unit-header" id="siteHeader">
     <a class="brand" href="../" aria-label="Volver a Grupo RAAB">
       <img src="assets/logo-grupo-raab-navbar.png" alt="Grupo Raab" width="2048" height="682" />
     </a>
@@ -52,7 +53,6 @@
       <a href="#proceso">Cómo trabajamos</a>
       <a href="../">Grupo RAAB</a>
       <a href="#cotizar" class="nav-cta">Solicitar propuesta</a>
-      <a href="#trabaja" class="nav-work">Trabajá con nosotros</a>
     </nav>
   </header>
 
@@ -61,7 +61,7 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <p class="kicker">Operador logístico para empresas, comercios y profesionales</p>
-          <h1>Cadetería y logística para empresas en Córdoba</h1>
+          <h1>Cadetería y logística en Córdoba</h1>
           <p class="lead">
             Coordinamos retiros, entregas, cobranzas y devoluciones para empresas y comercios. Hacemos repartos en Córdoba y cotizamos destinos fuera de la ciudad.
           </p>
@@ -78,36 +78,16 @@
           </div>
         </div>
 
-        <div class="hero-panel">
-          <div class="panel-head">
-            <span>Vista ilustrativa de gestión</span>
-
-          </div>
-
-          <div class="order-card active">
-            <span class="order-id">Ejemplo de gestión</span>
-            <strong>En ruta</strong>
-            <p>Nueva Córdoba · Entrega con firma</p>
-          </div>
-
-          <div class="map-card">
-            <div class="map-toolbar">
-              <span>Recorrido ilustrativo</span>
-            </div>
-            <svg viewBox="0 0 500 230" preserveAspectRatio="none" aria-hidden="true">
-              <path id="heroRoute" d="M40 172 C110 55, 195 170, 250 112 S390 50, 455 160" />
-              <circle class="route-marker" cx="40" cy="172" r="8" />
-              <circle class="route-marker" cx="250" cy="112" r="8" />
-              <circle class="route-marker" cx="455" cy="160" r="8" />
-            </svg>
-          </div>
-
-          <div class="mini-metrics">
-            <article><strong>01</strong><span>Recibimos el pedido</span></article>
-            <article><strong>02</strong><span>Coordinamos la entrega</span></article>
-            <article><strong>03</strong><span>Registramos el comprobante</span></article>
-          </div>
-        </div>
+        <article class="hero-panel delivery-proof">
+          <div class="panel-head"><span>Comprobante ilustrativo</span><strong>Entregado</strong></div>
+          <h2>Entrega RR-1041</h2>
+          <dl>
+            <div><dt>Destino</dt><dd>Nueva Córdoba</dd></div>
+            <div><dt>Recepción</dt><dd>Con firma</dd></div>
+            <div><dt>Comprobante</dt><dd>Foto de la comanda guardada</dd></div>
+          </dl>
+          <p>Al completar la entrega, registramos quién recibió el pedido y guardamos el comprobante.</p>
+        </article>
       </div>
     </section>
 
