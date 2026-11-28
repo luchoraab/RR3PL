@@ -1,5 +1,5 @@
 .portal-gallery {
-  width: min(100%, 980px);
+  width: min(100%, 820px);
   margin: clamp(32px, 6vw, 68px) auto 0;
   padding-block: 24px;
   color: #f1f5ff;
@@ -13,7 +13,7 @@
   display: grid;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   gap: 0;
-  aspect-ratio: 16/10;
+  aspect-ratio: 16/9;
   overflow: hidden;
   border: 1px solid #465062;
   border-radius: 20px;
@@ -54,7 +54,7 @@
 .gallery-controls button:focus-visible { outline: 2px solid #d8e7ff; outline-offset: 2px; }
 .gallery-count { min-width: 62px; text-align: center; font-variant-numeric: tabular-nums; }
 @media (max-width: 650px) {
-  .gallery.carousel { aspect-ratio: 4/3; border-radius: 14px; }
+  .gallery.carousel { aspect-ratio: 16/10; border-radius: 14px; }
 }
 .gallery.carousel :is(img, video):not(.current) { display: none; }
 .gallery.carousel img { touch-action: pan-y pinch-zoom; }
