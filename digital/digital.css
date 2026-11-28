@@ -47,3 +47,6 @@ body{background:radial-gradient(ellipse 55% 30% at 76% 8%,rgba(60,90,188,.16),tr
 .project-demo { padding-block: clamp(2rem, 5vw, 4rem); }
 .project-demo details { padding: .85rem 1rem; margin-top: .75rem; border: 1px solid #60708f; border-radius: .7rem; }
 .project-demo summary { cursor: pointer; }
+
+.project-demo details details { margin: .75rem 0 0 1rem; }
+.project-demo > .button { margin-top: 1rem; }

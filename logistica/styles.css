@@ -1344,3 +1344,8 @@ body::after {
 @media (max-width: 740px) {
   .courier-card { grid-template-columns: minmax(0, 1fr); }
 }
+
+@media (min-width: 900px) {
+  .process-grid.delivery-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.delivery-action { display: flex; justify-content: center; margin-top: 1.5rem; }

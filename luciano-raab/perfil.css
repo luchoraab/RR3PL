@@ -80,3 +80,6 @@ main section[id] { scroll-margin-top: 1.5rem; }
 
 .story h3 { margin: 1.8rem 0 .65rem; }
 .story h3:first-child { margin-top: 0; }
+
+.unit-links { align-self: start; margin-top: 0; }
+#contacto .profile-contact { display: inline-flex; padding: .75rem 1rem; border: 1px solid #8294af; border-radius: 999px; color: #f3f7ff; }

@@ -3,6 +3,7 @@ const controls = document.querySelector('.gallery-controls');
 const filters = document.querySelector('.gallery-filters');
 const allSlides = [...gallery.querySelectorAll('img, video')];
 const playback = controls.querySelector('.gallery-play');
+const caption = document.querySelector('.gallery-caption');
 const counter = controls.querySelector('.gallery-count');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 let slides = allSlides;
@@ -18,6 +19,8 @@ function show(index) {
   current = (index + slides.length) % slides.length;
   slides[current].classList.add('current');
   slides[current].removeAttribute('aria-hidden');
+  caption.textContent = slides[current].dataset.caption || slides[current].getAttribute('alt') || slides[current].getAttribute('aria-label');
+  caption.hidden = false;
   counter.textContent = `${current + 1} / ${slides.length}`;
 }
 

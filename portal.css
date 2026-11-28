@@ -467,3 +467,15 @@ html{scrollbar-gutter:stable}.team-person .profile-link{display:block}.profile-l
 @media (max-width: 940px) {
   .choice-card.digital .logo-area img { height: 125px; }
 }
+
+.portal-careers {
+  max-width: 980px;
+  width: 100%;
+  margin-inline: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .85rem 1.5rem;
+}
+.portal-careers p { margin-bottom: 0; }
