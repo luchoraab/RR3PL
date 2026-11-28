@@ -70,7 +70,9 @@ document.addEventListener("DOMContentLoaded", () => {
       const msg = buildWhatsAppMessage("Hola RR 3PL, quiero postularme para trabajar como cadete:", {
         "Nombre y apellido": data.get("nombre"),
         "Vehículo": data.get("vehiculo"),
-        "Zona": data.get("zona"),
+        "Zona de trabajo": data.get("zona"),
+        "Disponibilidad": data.get("disponibilidad"),
+        "Experiencia": data.get("experiencia"),
       });
       window.RRConsultation.whatsapp(msg);
     });
