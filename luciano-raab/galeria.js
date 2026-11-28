@@ -66,6 +66,23 @@ controls.addEventListener('click', event => {
   schedule();
 });
 
+let swipeStart;
+gallery.addEventListener('pointerdown', event => {
+  swipeStart = event.pointerType === 'touch' && event.target instanceof HTMLImageElement
+    ? { x: event.clientX, y: event.clientY } : undefined;
+});
+gallery.addEventListener('pointercancel', () => { swipeStart = undefined; });
+gallery.addEventListener('pointerup', event => {
+  if (!swipeStart) return;
+  const dx = event.clientX - swipeStart.x;
+  const dy = event.clientY - swipeStart.y;
+  swipeStart = undefined;
+  if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+  playing = false;
+  show(current + (dx < 0 ? 1 : -1));
+  schedule();
+});
+
 motion.addEventListener('change', () => {
   if (motion.matches) playing = false;
   schedule();

@@ -273,7 +273,7 @@
         <div class="quote-copy">
           <p class="kicker">Hablemos</p>
           <h2>Contanos qué necesitás. Te ayudamos a resolverlo.</h2>
-          <p>Decinos de dónde sale el pedido y a dónde tiene que llegar. Si ya sabés cuándo o cuántos envíos necesitás, podés agregarlo en el mensaje.</p>
+          <p>Elegí si necesitás un envío puntual o repartos para tu negocio. Te vamos a pedir los datos básicos para cotizar.</p>
 
           <div class="contact-boxes">
             <a href="https://wa.me/5493517059319?text=Hola%2C%20RR%203PL.%20Quiero%20cotizar%20un%20env%C3%ADo.%20Origen%3A%20__.%20Destino%3A%20__.%20Fecha%3A%20__.%20Cantidad%20de%20env%C3%ADos%3A%20__." target="_blank" rel="noreferrer">+54 351 705 9319</a>
@@ -284,27 +284,19 @@
 
         <a class="consultation-fallback consultation-open" href="https://wa.me/5493517059319?text=Hola%2C%20quiero%20cotizar%20un%20env%C3%ADo.">Cotizar un envío por WhatsApp</a>
     <form class="form-card" id="quoteForm" data-dialog-title="Cotizar un envío" hidden method="post">
-          <label>
-            Nombre / Empresa
-            <input type="text" name="empresa" placeholder="Ej: Dermocosmética Córdoba" required />
+          <label class="full">¿Qué necesitás?
+            <select name="modalidad">
+              <option value="puntual">Necesito un envío puntual</option>
+              <option value="recurrente">Busco repartos para mi negocio</option>
+            </select>
           </label>
-
-
-
-
-
-          <label>Origen <input name="origen" required></label>
-          <label>Destino <input name="destino" required></label>
-
-
-
-
-
-          <label class="full">
-            Detalle (opcional)
-            <textarea name="detalle" rows="3" placeholder="Fecha, cantidad de envíos u otro dato útil"></textarea>
-          </label>
-
+          <label class="full">Nombre o empresa <input name="empresa" required></label>
+          <label data-quote="puntual">Origen <input name="origen" required></label>
+          <label data-quote="puntual">Destino <input name="destino" required></label>
+          <label data-quote="puntual">Fecha (opcional) <input type="date" name="fecha"></label>
+          <label data-quote="recurrente" hidden>Zona de reparto <input name="zona" disabled required></label>
+          <label data-quote="recurrente" hidden>Frecuencia aproximada <input name="frecuencia" placeholder="Ej. tres veces por semana" disabled required></label>
+          <label class="full">Detalle (opcional) <textarea name="detalle" rows="3"></textarea></label>
           <button class="button button-dark full" type="submit">Continuar en WhatsApp</button>
         </form>
       </div>

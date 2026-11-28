@@ -38,14 +38,29 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const quoteForm = document.getElementById("quoteForm");
   if (quoteForm) {
-    window.RRConsultation?.bind(quoteForm, data => {
-      const msg = buildWhatsAppMessage("Hola RR 3PL, quiero solicitar una propuesta de servicios logísticos:", {
-        "Empresa / Nombre": data.get("empresa"),
-        "Origen": data.get("origen"),
-        "Destino": data.get("destino"),
-        "Detalle": data.get("detalle"),
+    const mode = quoteForm.elements.namedItem("modalidad");
+    function updateQuoteFields() {
+      quoteForm.querySelectorAll("[data-quote]").forEach(label => {
+        label.hidden = label.dataset.quote !== mode.value;
+        label.querySelector("input").disabled = label.hidden;
       });
-      window.RRConsultation.whatsapp(msg);
+    }
+    mode.addEventListener("change", updateQuoteFields);
+    updateQuoteFields();
+
+    window.RRConsultation?.bind(quoteForm, data => {
+      const recurring = data.get("modalidad") === "recurrente";
+      const title = recurring
+        ? "Hola RR 3PL, busco repartos para mi negocio."
+        : "Hola RR 3PL, quiero cotizar un envío puntual.";
+      const fields = recurring
+        ? { "Zona de reparto": data.get("zona"), "Frecuencia aproximada": data.get("frecuencia") }
+        : { "Origen": data.get("origen"), "Destino": data.get("destino"), "Fecha": data.get("fecha") };
+      window.RRConsultation.whatsapp(buildWhatsAppMessage(title, {
+        "Nombre / Empresa": data.get("empresa"),
+        ...fields,
+        "Detalle": data.get("detalle"),
+      }));
     });
   }
 
