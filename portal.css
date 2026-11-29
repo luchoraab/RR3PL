@@ -476,24 +476,27 @@ html{scrollbar-gutter:stable}.team-person .profile-link{display:block}.profile-l
 .choice-bottom .choice-action { margin-top: .5rem; }
 
 @media (max-width: 940px) {
-  .choices { grid-auto-rows: 1fr; align-items: stretch; }
+  .choices { grid-auto-rows: 1fr; align-items: stretch; gap: 14px; }
   .choice-card {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    grid-template-columns: minmax(0, 34fr) minmax(0, 66fr);
     grid-template-rows: 1fr;
-    gap: 12px;
+    gap: 10px;
+    padding: 12px;
   }
   .choice-card .logo-area,
   .choice-card .choice-bottom { grid-row: 1; }
-  .choice-card .logo-area { align-self: stretch; height: auto; min-height: 110px; margin: 0; }
+  .choice-card .logo-area { align-self: center; width: 100%; height: auto; min-height: 0; aspect-ratio: 1; margin: 0; }
   .choice-card .logo-area img { height: auto; max-height: 112px; }
   .choice-card.digital .logo-area img { max-height: 122px; }
-  .choice-card .choice-bottom { padding-inline-start: 12px; }
+  .choice-card .choice-bottom { padding: 2px 0 2px 10px; }
+  .choice-card .choice-bottom > div { height: auto; grid-template-rows: repeat(4, auto); }
+  .choice-card .choice-action { margin-top: .15rem; }
 }
 
-@media (max-width: 360px) {
+@media (max-width: 320px) {
   .choice-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
   .choice-card .choice-bottom { grid-column: 1; grid-row: 2; border-left: 0; padding-inline-start: 0; }
-  .choice-card .logo-area { height: 124px; }
+  .choice-card .logo-area { height: 104px; aspect-ratio: auto; }
 }
 
 .portal-careers {
