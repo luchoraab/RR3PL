@@ -20,7 +20,6 @@ p{color:#ccd1da}
 .chapter p:first-child{margin-top:0}
 article+article{margin-top:30px}
 footer{padding:45px 0}
-footer a{display:inline-block;margin:20px 24px 0 0}
 @media(max-width:650px){.hero,.chapter{grid-template-columns:1fr}.portrait{max-height:460px;object-fit:contain}}
 
 .career article{border-left:2px solid #778ba8;padding-left:1.25rem}
@@ -82,4 +81,34 @@ main section[id] { scroll-margin-top: 1.5rem; }
 .story h3:first-child { margin-top: 0; }
 
 .unit-links { align-self: start; margin-top: 0; }
-#contacto .profile-contact { display: inline-flex; padding: .75rem 1rem; border: 1px solid #8294af; border-radius: 999px; color: #f3f7ff; }
+
+.profile-contact {
+  padding-block: clamp(24px, 5vw, 48px);
+  border-top: 1px solid #465062;
+}
+.profile-contact h2 { margin: 0 0 16px; }
+.profile-contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 660px;
+}
+.profile-contact-links a {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid #465062;
+  border-radius: 14px;
+  color: #f3f7ff;
+  background: #202632;
+  text-decoration: none;
+}
+.profile-contact-links a:is(:hover, :focus-visible) { background: #2d3748; }
+.profile-contact-links span { color: #c4cfdf; overflow-wrap: anywhere; }
+.profile-footer { padding: 18px 0 28px; font-size: .8rem; color: #b7c2d3; }
+.profile-footer p { margin: 0; }
+.profile-footer p + p { margin-top: 4px; }
+
+@media (max-width: 600px) {
+  .profile-contact-links { grid-template-columns: 1fr; }
+}
