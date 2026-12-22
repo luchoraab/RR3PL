@@ -146,8 +146,8 @@ body::after {content:"";position:fixed;inset:0;pointer-events:none;background:ra
 
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.23fr) repeat(3, minmax(0, 1fr));
-  grid-template-areas: "kevin celeste rocio luciano dylan zacarias franco";
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.23fr) repeat(2, minmax(0, 1fr));
+  grid-template-areas: "kevin celeste rocio luciano dylan franco";
   align-items: end;
   gap: clamp(6px, 1.2vw, 16px);
 }
@@ -244,21 +244,14 @@ body::after {content:"";position:fixed;inset:0;pointer-events:none;background:ra
 @media (max-width: 820px) {
   .team-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "luciano luciano" "dylan zacarias" "franco kevin" "rocio celeste";
+    grid-template-areas: "luciano dylan" "franco kevin" "rocio celeste";
     align-items: stretch;
     gap: 12px;
   }
   .team-person { display: flex; flex-direction: column; border-radius: 14px; }
   .team-person img { display: block; aspect-ratio: 1; object-position: var(--portrait-position, center top); }
   .team-person figcaption { flex: 1; min-height: 65px; padding: 10px 5px; }
-  .team-person--luciano {
-    display: grid;
-    grid-template-columns: minmax(0, 45%) minmax(0, 1fr);
-    align-items: stretch;
-  }
-  .team-person--luciano .profile-link { align-self: center; }
-  .team-person--luciano figcaption { text-align: left; padding: 16px; }
-  .team-person--luciano strong { font-size: clamp(1.05rem, 4vw, 1.65rem); }
+  .team-person--luciano figcaption { min-height: 76px; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -422,7 +415,6 @@ html{scrollbar-gutter:stable}.team-person .profile-link{display:block}.profile-l
   .team-person--kevin { --portrait-position: center 18%; }
   .team-person--celeste { --portrait-position: center 21%; }
   .team-person--franco { --portrait-position: center 20%; }
-  .team-person--zacarias { --portrait-position: center 18%; }
   .team-person--dylan { --portrait-position: center 20%; }
   .team-person--rocio { --portrait-position: center 13%; }
 }
@@ -442,7 +434,6 @@ html{scrollbar-gutter:stable}.team-person .profile-link{display:block}.profile-l
 
 .team-person--luciano { grid-area: luciano; }
 .team-person--dylan { grid-area: dylan; }
-.team-person--zacarias { grid-area: zacarias; }
 .team-person--franco { grid-area: franco; }
 .team-person--kevin { grid-area: kevin; }
 .team-person--rocio { grid-area: rocio; }
