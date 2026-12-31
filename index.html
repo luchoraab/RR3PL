@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0a0c10">
-  <title>Grupo RAAB en Córdoba | Alquiler de autos, logística y software</title>
-  <meta name="description" content="Grupo RAAB. Ingresá a RR Motors, RR Third-Party Logistics o RR Digital Solutions. Alquiler de vehículos, logística y desarrollo de páginas web y aplicaciones.">
+  <title>Grupo RAAB Córdoba | Alquiler de autos, logística y software</title>
+  <meta name="description" content="Grupo RAAB en Córdoba: alquiler de autos y taller (RR Motors), cadetería y mensajería (RR 3PL), páginas web y aplicaciones (RR Digital Solutions).">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://rr-raab.com/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -14,29 +14,39 @@
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <script>
     try {
-      if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('rr_intro_seen')) {
+      const connection = navigator.connection;
+      const constrained = connection?.saveData || ['slow-2g', '2g'].includes(connection?.effectiveType);
+      if (!constrained && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches && !sessionStorage.getItem('rr_intro_seen')) {
         document.documentElement.classList.add('rr-preintro');
-        window.rrIntroFallback = setTimeout(() => document.documentElement.classList.remove('rr-preintro'), 2300);
+        window.rrIntroFallback = setTimeout(() => document.documentElement.classList.remove('rr-preintro'), 1800);
       }
     } catch {}
   </script>
   <link rel="stylesheet" href="portal.css">
   <meta property="og:type" content="website"><meta property="og:locale" content="es_AR">
-  <meta property="og:site_name" content="Grupo RAAB"><meta property="og:title" content="Grupo RAAB en Córdoba | Alquiler de autos, logística y software">
-  <meta property="og:description" content="RR Motors · RR Third-Party Logistics · RR Digital Solutions">
+  <meta property="og:site_name" content="Grupo RAAB"><meta property="og:title" content="Grupo RAAB Córdoba | Alquiler de autos, logística y software">
+  <meta property="og:description" content="Grupo RAAB en Córdoba: alquiler de autos y taller (RR Motors), cadetería y mensajería (RR 3PL), páginas web y aplicaciones (RR Digital Solutions).">
   <meta property="og:url" content="https://rr-raab.com/"><meta property="og:image" content="https://rr-raab.com/assets/grupo-raab-logo.png">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://rr-raab.com/#organizacion","name":"Grupo RAAB","url":"https://rr-raab.com/","logo":"https://rr-raab.com/assets/grupo-raab-logo.png","subOrganization":[{"@type":"Organization","@id":"https://rr-raab.com/#organizacion","name":"RR Motors","url":"https://rr-raab.com/motors/"},{"@type":"Organization","@id":"https://rr-raab.com/#organizacion","name":"RR Third-Party Logistics","url":"https://rr-raab.com/logistica/"},{"@type":"Organization","@id":"https://rr-raab.com/#organizacion","name":"RR Digital Solutions","url":"https://rr-raab.com/digital/"}],"@id":"https://rr-raab.com/#organizacion"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://rr-raab.com/#organizacion","name":"Grupo RAAB","legalName":"RR RAAB S.A.S.","url":"https://rr-raab.com/","logo":{"@type":"ImageObject","url":"https://rr-raab.com/assets/grupo-raab-logo.png","width":1268,"height":390},"description":"Grupo RAAB en Córdoba: alquiler de autos y taller (RR Motors), cadetería y mensajería (RR 3PL), páginas web y aplicaciones (RR Digital Solutions).","telephone":"+54 9 351 705 9319","email":"contacto@rr-raab.com","address":{"@type":"PostalAddress","streetAddress":"Duarte Quirós 1280","addressLocality":"Córdoba","addressRegion":"Córdoba","addressCountry":"AR"},"areaServed":{"@type":"City","name":"Córdoba"},"sameAs":["https://www.instagram.com/gruporaab/"],"founder":{"@id":"https://rr-raab.com/luciano-raab/#luciano"},"subOrganization":[{"@type":"AutoRental","@id":"https://rr-raab.com/motors/#empresa","name":"RR Motors","url":"https://rr-raab.com/motors/"},{"@type":"Organization","@id":"https://rr-raab.com/logistica/#empresa","name":"RR 3PL · Third-Party Logistics","url":"https://rr-raab.com/logistica/"},{"@type":"Organization","@id":"https://rr-raab.com/digital/#empresa","name":"RR Digital Solutions","url":"https://rr-raab.com/digital/"}]},{"@type":"WebSite","@id":"https://rr-raab.com/#sitio","name":"Grupo RAAB","alternateName":["Grupo Raab","RR RAAB S.A.S."],"url":"https://rr-raab.com/","publisher":{"@id":"https://rr-raab.com/#organizacion"},"inLanguage":"es-AR"},{"@type":"WebPage","@id":"https://rr-raab.com/#pagina","url":"https://rr-raab.com/","name":"Grupo RAAB Córdoba | Alquiler de autos, logística y software","description":"Grupo RAAB en Córdoba: alquiler de autos y taller (RR Motors), cadetería y mensajería (RR 3PL), páginas web y aplicaciones (RR Digital Solutions).","inLanguage":"es-AR","isPartOf":{"@id":"https://rr-raab.com/#sitio"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://rr-raab.com/assets/grupo-raab-logo.png"},"mainEntity":{"@id":"https://rr-raab.com/#organizacion"}}]}</script>
   <link rel="stylesheet" href="consultation-dialog.css">
   <script src="consultation-submit.js" defer></script>
   <script src="consultation-dialog.js" defer></script>
   <script src="careers.js" defer></script>
+  <meta property="og:image:width" content="1268">
+  <meta property="og:image:height" content="390">
+  <meta property="og:image:alt" content="Grupo RAAB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Grupo RAAB Córdoba | Alquiler de autos, logística y software">
+  <meta name="twitter:description" content="Grupo RAAB en Córdoba: alquiler de autos y taller (RR Motors), cadetería y mensajería (RR 3PL), páginas web y aplicaciones (RR Digital Solutions).">
+  <meta name="twitter:image" content="https://rr-raab.com/assets/grupo-raab-logo.png">
+  <meta name="twitter:image:alt" content="Grupo RAAB">
 </head>
 <body>
   <div class="intro-scene" id="introScene" aria-label="Presentación de Grupo RAAB">
     <div class="intro-signature">
-      <img class="intro-mark" src="assets/rr-monograma-intro.png" alt="RR" fetchpriority="high">
+      <img class="intro-mark" src="assets/rr-monograma-intro.webp" alt="RR" fetchpriority="high">
       <div class="intro-lockup">
-        <img src="assets/grupo-raab-logo.png" alt="Grupo RAAB" width="1268" height="390">
+        <img src="assets/grupo-raab-logo.webp" alt="Grupo RAAB" width="1268" height="390">
       </div>
     </div>
     <button class="intro-skip" type="button" id="introSkip">Omitir animación</button>
@@ -45,8 +55,7 @@
   <main class="portal">
     <header class="portal-heading">
       <div class="portal-identity">
-        <h1 class="portal-title"><img src="assets/grupo-raab-logo.png" alt="Grupo RAAB" class="group-logo"></h1>
-        <p>Movilidad, logística y tecnología en Córdoba</p>
+        <h1 class="portal-title"><img src="assets/grupo-raab-logo.webp" alt="Grupo RAAB" width="1268" height="390" class="group-logo"><span class="portal-tagline">Movilidad, logística y tecnología en Córdoba</span></h1>
       </div>
       <a class="collaborator-access" href="https://app.gruporaab.com/">
         <svg class="collaborator-access-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -58,7 +67,7 @@
     </header>
     <nav class="choices" aria-label="Unidades de negocio de Grupo RAAB">
       <a class="choice-card motors" href="motors/">
-        <div class="logo-area"><img src="assets/rr-motors-transparent.png" alt=""></div>
+        <div class="logo-area"><img src="assets/rr-motors-transparent.webp" alt=""></div>
         <div class="choice-bottom">
           <div>
             <span class="choice-brand">RR Motors</span>
@@ -79,7 +88,7 @@
           <div>
             <span class="choice-brand">RR 3PL</span>
             <h2>Cadetería y logística</h2>
-            <p>Envíos puntuales y repartos para negocios en Córdoba.</p>
+            <p>Mensajería, envíos y repartos para negocios en Córdoba.</p>
             <span class="choice-action">Cotizar un envío <span aria-hidden="true">→</span></span>
           </div>
         </div>
@@ -100,8 +109,8 @@
       <h2 id="team-title">Nuestro equipo</h2>
       <div class="team-grid">
         <figure class="team-person team-person--luciano" style="--step:0">
-          <a class="profile-link" href="luciano-raab/?intro=lr" aria-label="Conocer a Luciano Raab, fundador y presidente de Grupo RAAB"><img src="assets/equipo/luciano.webp" width="620" height="592" loading="lazy" alt="Luciano Raab, presidente de Grupo RAAB" decoding="async"></a>
-          <figcaption><strong><a href="luciano-raab/?intro=lr">Luciano Raab</a></strong><span>Presidente</span><a class="team-profile-action" href="luciano-raab/?intro=lr">Conocé a Luciano →</a></figcaption>
+          <a class="profile-link" href="luciano-raab/" data-profile-intro aria-label="Conocer a Luciano Raab, fundador y presidente de Grupo RAAB"><img src="assets/equipo/luciano.webp" width="620" height="592" loading="lazy" alt="Luciano Raab, presidente de Grupo RAAB" decoding="async"></a>
+          <figcaption><strong><a href="luciano-raab/" data-profile-intro>Luciano Raab</a></strong><span>Presidente</span><a class="team-profile-action" href="luciano-raab/" data-profile-intro>Conocé a Luciano →</a></figcaption>
         </figure>
         <figure class="team-person team-person--dylan" style="--step:1">
           <img src="assets/equipo/dylan.webp" width="620" height="707" loading="lazy" alt="Dylan Guzmán, gerente de logística de Grupo RAAB" decoding="async">
@@ -148,7 +157,7 @@
         <button type="submit" class="consultation-open">Abrir correo para adjuntar mi CV</button>
       </form>
     </section>
-    <footer class="portal-footer"><span>© 2026 Grupo RAAB · RR RAAB S.A.S. · CUIT 33-71952606-9</span><a href="mailto:contacto@rr-raab.com">contacto@rr-raab.com</a></footer>
+    <footer class="portal-footer"><span>© 2026 Grupo RAAB · RR RAAB S.A.S. · CUIT 33-71952606-9</span><div class="portal-footer-contact"><span>Duarte Quirós 1280 · Córdoba</span><a href="mailto:contacto@rr-raab.com">contacto@rr-raab.com</a><a href="https://www.instagram.com/gruporaab/" rel="me noopener" target="_blank" aria-label="Instagram oficial de Grupo RAAB">@gruporaab</a></div></footer>
   </main>
   <script src="portal-intro.js" defer></script>
   <script src="team.js" defer></script>

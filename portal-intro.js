@@ -12,7 +12,7 @@
   clearTimeout(window.rrIntroFallback);
   portal.inert = true;
   skip.focus({ preventScroll: true });
-  const timer = setTimeout(finish, 1720);
+  const timer = setTimeout(finish, 1500);
   scene.addEventListener('pointerdown', onPointer);
   window.addEventListener('wheel', finish, { passive: true, once: true });
   skip.addEventListener('click', finish, { once: true });
